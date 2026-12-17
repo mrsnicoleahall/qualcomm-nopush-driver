@@ -1,0 +1,4 @@
+*.so
+*.zip
+nopush-check
+.built.so

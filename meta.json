@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "Qualcomm system driver, no push descriptors",
+  "description": "Your device's own Qualcomm driver with VK_KHR_push_descriptor hidden, to stop the crash in CoreTiming after a few minutes of play",
+  "author": "mrsnicoleahall",
+  "packageVersion": "1.0.0",
+  "vendor": "Qualcomm",
+  "driverVersion": "system",
+  "minApi": 28,
+  "libraryName": "vulkan.adreno-nopush.so"
+}
